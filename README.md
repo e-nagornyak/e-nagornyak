@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
-  <img src="assets/banner-light.svg" alt="Evhen Nagornyak — Full-stack &amp; mobile developer from Ukraine" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/carpathians-dusk.svg" />
+  <img src="assets/carpathians-dawn.svg" alt="Evhen Nagornyak — Full-stack &amp; mobile developer from Ukraine" width="100%" />
 </picture>
 
 <p align="center">
@@ -116,7 +116,7 @@ I’m also experimenting with keyboard navigation in **Radix UI** and ways to ca
 
 <a href="https://t.me/e_nagorniak">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg" />
-    <img src="assets/footer-light.svg" alt="Message me on Telegram — @e_nagorniak" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/campfire-dusk.svg" />
+    <img src="assets/campfire-dawn.svg" alt="Message me on Telegram — @e_nagorniak" width="100%" />
   </picture>
 </a>
