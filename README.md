@@ -1,6 +1,8 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/carpathians-dusk.svg" />
-  <img src="assets/carpathians-dawn.svg" alt="Evhen Nagornyak — Full-stack &amp; mobile developer from Ukraine" width="100%" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/carpathians-dusk.svg" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/carpathians-dawn.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/carpathians-dusk-animated.svg" />
+  <img src="assets/carpathians-dawn-animated.svg" title="Carpathians · Ukraine" alt="Evhen Nagornyak — Full-stack &amp; mobile developer from Ukraine" width="100%" />
 </picture>
 
 <p align="center">
@@ -114,9 +116,11 @@ How much code should a web app and a mobile app share? I’m exploring that in *
 
 I’m also experimenting with keyboard navigation in **Radix UI** and ways to catch performance regressions in **CI**.
 
-<a href="https://t.me/e_nagorniak">
+<a href="https://t.me/e_nagorniak" title="Telegram · @e_nagorniak">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/campfire-dusk.svg" />
-    <img src="assets/campfire-dawn.svg" alt="Message me on Telegram — @e_nagorniak" width="100%" />
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/campfire-dusk.svg" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/campfire-dawn.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/campfire-dusk-animated.svg" />
+    <img src="assets/campfire-dawn-animated.svg" alt="Message me on Telegram — @e_nagorniak" width="100%" />
   </picture>
 </a>
